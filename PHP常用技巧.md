@@ -1,4 +1,5 @@
-++获取变量名
++ 获取变量名
+
 ```php
 function get_variable_name(&$var, $scope = NULL) {
        if (NULL == $scope) {
